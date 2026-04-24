@@ -1,0 +1,23 @@
+# Byte compiled / cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pkl
+
+# Virtual environments
+.venv/
+env/
+venv/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Data files
+data/raw/
+
+# VS Code Settings
+.vscode/
+
+# PPT files
+*.pptx

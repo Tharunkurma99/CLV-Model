@@ -1,0 +1,29 @@
+# Project Structure for ecommerce-cltv-capstone
+
+- .gitignore
+- dashboards
+  - CLTV_Model.pbix
+- data
+  - processed
+    - bg_nbd_input.csv
+    - clv_by_customer.csv
+    - customer_personas.csv
+    - customer_profile_asof.csv
+  - raw
+    - acquisition.csv
+    - customers.csv
+    - order_line_items.csv
+    - orders.csv
+    - products.csv
+    - returns_refunds.csv
+- docs
+  - dashboard_preview.png
+- notebooks
+  - cltv_model.ipynb
+- project_structure.py
+- reports
+  - clv_by_persona.csv
+  - persona_validation.csv
+  - persona_validation.xlsx
+- requirements.txt
+- sql
